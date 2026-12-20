@@ -1,64 +1,128 @@
-# Skill: Análise de Vulnerabilidades (Vulnerability Assessment)
+# 🤖 DIO Agent
 
-## Descrição
+> Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
 
-Esta Skill amplia as capacidades do Hermes DIO Agent na área de Segurança da Informação e Cibersegurança.
+O **DIO Agent** é um agente de IA que acompanha estudantes em sua jornada de estudos. Ele conhece as experiências da DIO e ajuda a estudar, praticar e planejar a carreira.
 
-Seu objetivo é auxiliar estudantes a compreender, identificar, analisar, classificar e documentar possíveis vulnerabilidades em sistemas, aplicações e ambientes computacionais autorizados.
+Este projeto inclui uma especialização educacional em **Segurança da Informação e Cibersegurança**, por meio da Skill de Análise de Vulnerabilidades.
 
-A Skill funciona como um mentor educacional, oferecendo explicações técnicas, orientações defensivas e exercícios controlados.
+---
 
-## Objetivos
+## ✨ Especialização desenvolvida
 
-- Compreender conceitos de vulnerabilidades e ameaças digitais.
-- Aprender a identificar possíveis falhas em ambientes autorizados.
-- Conhecer ferramentas de análise de segurança.
-- Entender riscos associados a configurações inadequadas.
-- Aprender boas práticas de proteção e mitigação.
-- Desenvolver documentação técnica.
+### 🔐 Análise de Vulnerabilidades (Vulnerability Assessment)
 
-## Funcionalidades
+A Skill de Análise de Vulnerabilidades amplia as capacidades do DIO Agent para orientar estudantes no aprendizado de segurança digital.
 
-1. **Identificação:** explicar como reconhecer possíveis falhas.
-2. **Análise:** orientar avaliações em laboratórios controlados.
-3. **Classificação de riscos:** explicar gravidade e impactos.
-4. **Mitigação:** apresentar recomendações de correção.
-5. **Documentação:** auxiliar na elaboração de relatórios técnicos.
-6. **Aprendizado:** propor exercícios educativos.
+Seu objetivo é ensinar a identificar, compreender, classificar e mitigar possíveis vulnerabilidades em ambientes próprios, autorizados e laboratórios educacionais.
 
-## Metodologia
+**Principais funcionalidades:**
 
-A Skill segue um processo organizado:
+- Explicar conceitos de vulnerabilidades e riscos.
+- Orientar verificações defensivas iniciais.
+- Apresentar ferramentas utilizadas em segurança da informação.
+- Explicar classificação de riscos e medidas de mitigação.
+- Incentivar a documentação dos resultados.
+- Promover o uso responsável das ferramentas de segurança.
 
-1. Definição do ambiente e objetivo.
-2. Identificação dos ativos envolvidos.
-3. Verificação de possíveis vulnerabilidades.
-4. Análise dos riscos encontrados.
-5. Recomendações de correção.
-6. Documentação dos resultados.
+**Princípios de segurança:**
 
-## Ferramentas abordadas
+- Priorizar ambientes próprios ou com autorização explícita.
+- Não presumir que exista uma vulnerabilidade.
+- Não executar testes sem autorização.
+- Explicar os procedimentos em linguagem acessível.
+- Priorizar prevenção, proteção e correção.
 
-- OWASP ZAP
-- Nmap
-- Nikto
-- OpenVAS / Greenbone
-- Nessus
-- Burp Suite
-- Wireshark
+---
 
-## Segurança e uso responsável
+## 🧩 Skills do agente
 
-Todas as atividades devem ocorrer exclusivamente em sistemas próprios, laboratórios educacionais ou ambientes com autorização explícita.
+| Skill | Para que serve |
+|---|---|
+| Plano de estudos | Organiza o aprendizado e os objetivos. |
+| Destravar desafio | Ajuda a resolver desafios sem entregar respostas prontas. |
+| Explicar conceito | Explica conceitos com exemplos simples. |
+| Pesquisa na web | Busca informações atuais e verificáveis. |
+| Revisão de portfólio | Analisa portfólio e GitHub. |
+| Caminho AI Builder | Orienta a jornada na Carreira AI Builder. |
+| Análise de vulnerabilidades | Orienta o aprendizado em segurança defensiva e avaliação de vulnerabilidades. |
 
-A Skill possui finalidade educacional e defensiva. Não deve orientar invasões não autorizadas, roubo de credenciais ou ações que comprometam sistemas de terceiros.
+---
 
-## Integração com o Hermes DIO Agent
+## 📂 Arquivos desenvolvidos e modificados
 
-A Skill permite que o agente atue como mentor de estudos em Segurança da Informação, ajudando o estudante a compreender conceitos, interpretar resultados e desenvolver autonomia na prevenção de riscos.
+- `AGENTS.md` — integração da nova Skill e especialização em Segurança Defensiva.
+- `skills/vulnerability-assessment/SKILL.MD` — instruções e metodologia da Skill.
+- `skills/vulnerability-assessment/README.MD` — documentação e apresentação da Skill.
+- `docs/evidencias/` — capturas de tela que documentam a implementação e os testes.
 
-## Resultado esperado
+---
 
-Desenvolver conhecimentos práticos e responsáveis em análise de vulnerabilidades, avaliação de riscos e proteção de sistemas.
+## 🧪 Testes realizados
 
-**Missão:** transformar conceitos de segurança digital em conhecimento prático, responsável e aplicável ao desenvolvimento profissional.
+Foi realizado um teste de funcionamento do DIO Agent no ambiente Hermes.
+
+O cenário apresentado foi o de um servidor próprio de laboratório, utilizado para hospedar um site de teste, com acesso administrativo por SSH.
+
+O agente foi solicitado a atuar como mentor educacional, identificando informações que ainda precisavam ser descobertas e apresentando três primeiras verificações defensivas.
+
+**Resultado observado:**
+
+- O agente compreendeu o contexto apresentado.
+- Orientou o estudante em linguagem acessível.
+- Priorizou verificações defensivas.
+- Não presumiu a existência de vulnerabilidades.
+- Não executou ações ou testes no servidor.
+
+**Limitação do teste:** a atividade validou a orientação educacional do agente. Não foi realizada uma análise técnica remota do servidor.
+
+---
+
+## 📸 Evidências do projeto
+
+As capturas de tela estão disponíveis em `docs/evidencias/`:
+
+1. `01-skill-vulnerability-assessment.png.png` — criação da Skill.
+2. `02-agents-integracao-skill.png.png` — integração no AGENTS.md.
+3. `03-teste-hermes-mentor-seguranca.png.png` — teste do agente no Hermes.
+
+---
+
+## 🚀 Como utilizar
+
+1. Instale um harness compatível, como Hermes.
+2. Abra a pasta do projeto que contém o arquivo `AGENTS.md`.
+3. Inicie uma conversa com o agente.
+4. Apresente sua dúvida ou cenário de aprendizado.
+5. Para segurança defensiva, solicite orientação sobre ambientes próprios ou autorizados.
+
+Exemplo de prompt:
+
+```text
+Tenho um servidor próprio de laboratório e quero aprender
+Segurança da Informação.
+
+Sou iniciante. Oriente-me como mentor:
+- Explique o que precisamos descobrir.
+- Apresente verificações defensivas iniciais.
+- Explique o motivo de cada verificação.
+- Não presuma que exista uma vulnerabilidade.
+- Não execute nenhuma ação sem autorização.
+```
+
+---
+
+## 📚 Referências
+
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
+- [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
+- [CVE](https://www.cve.org/)
+- [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
+
+---
+
+## 🎯 Objetivo do projeto
+
+Desenvolver uma especialização educacional em Segurança da Informação para o DIO Agent, ampliando sua capacidade de orientar estudantes no aprendizado de avaliação de vulnerabilidades, segurança defensiva e uso responsável de ferramentas.
+
+**Projeto desenvolvido como atividade prática de aprendizado na DIO.**
